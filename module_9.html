@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>loading...</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="app.js" defer></script>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container mt-5">
+        <h3>Loading Profile</h3>
+        <!--Spinning Boarder-->
+        <div class="spinner-border text-primary"></div>
+        <!--Spinning Grow-->
+        <div class="spinner-grow text-success"></div>
+        <hr>
+        <!--Placeholder-->
+        <h5>
+            <span class="placeholder bg-warning col-6"></span>
+        </h5>
+        <!--placeholder Glow-->
+        <div class="placeholder-glow">
+            <span class="placeholder bg-success col-8"></span>
+        </div>
+        <!--placeholder Wave-->
+        <div class="placeholder-wave">
+            <span class="placeholder bg-danger col-10 "></span>
+        </div>
+
+        <hr>
+        <hr>
+
+        <div class="container py-5">
+            <h1 class="mb-4">Student Project</h1>
+            <!--Loading State-->
+            <div id="loadingState" class="teat-centre p-4">
+                <div class="spinner-border text-primary" role="status">
+                </div>
+                <p class="mt-2"> Loading projects.... </p>
+                <!--SUCCESS STATE-->
+                <div id="successState" class="d-none">
+                    <div class="row g-3">
+                        <div class="col-md-4">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5>Portfolio Website</h5>
+                                    <p>Personal portfolio using Bootstrap</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5>Weather App</h5>
+                                    <p>Weather information using an API.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--Empty state-->
+                <div id="emptyState" class="alter alter-info d-none" role="status">
+                    No projects found. Try another search.
+                </div>
+                <!--Error State-->
+                <div id="errorState" class="alter alter-danger d-none" role="alert">Unable to load projects. Please try
+                    again.
+                    <button class="btn btn-danger btn-sm ms-2" onclick="loadProjects()">Retry</button>
+                </div>
+            </div>
+            <!--DEMO BUTTONS-->
+            <div class="mt-4 d-flex flex-row gap-2">
+                <button class="btn btn-primary" onclick="showState('loading')">Loading</button></div>
+
+
+                <button class="btn btn-success" onclick="showState('success')">success</button>
+
+                <button class="btn btn-warning" onclick="showState('empty')">Empty</button>
+
+                <button class="btn btn-danger" onclick="showState('error')">Error</button>
+
+            </div>
+
+        </div>
+
+</body>
+<script>
+    function showState(state) {
+        document.getElementById("loadingState")
+        .classList.add("d-none");
+        document.getElementById("successState")
+        .classList.add("d-none");
+         document.getElementById("emptyState")
+        .classList.add("d-none");
+         document.getElementById("errorState")
+        .classList.add("d-none");
+        document.getElementById(state + "state")
+        .classList.remove("d-none");
+
+    }
+    function loadProjects() {
+        showState("loading");
+        // Simulating a server response
+        setTimeout(function() {
+            showState("success");
+        }, 2000);
+    }
+    
+</script>
+
+</html>
