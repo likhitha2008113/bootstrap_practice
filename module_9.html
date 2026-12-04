@@ -81,42 +81,66 @@
             </div>
             <!--DEMO BUTTONS-->
             <div class="mt-4 d-flex flex-row gap-2">
-                <button class="btn btn-primary" onclick="showState('loading')">Loading</button></div>
-
-
-                <button class="btn btn-success" onclick="showState('success')">success</button>
-
-                <button class="btn btn-warning" onclick="showState('empty')">Empty</button>
-
-                <button class="btn btn-danger" onclick="showState('error')">Error</button>
-
+                <button class="btn btn-primary" onclick="showState('loading')">Loading</button>
             </div>
 
+
+            <button class="btn btn-success" onclick="showState('success')">success</button>
+
+            <button class="btn btn-warning" onclick="showState('empty')">Empty</button>
+
+            <button class="btn btn-danger" onclick="showState('error')">Error</button>
+
         </div>
+
+    </div>
+        <!--Skip link must come before navbar-->
+    <a href="main" class="visually-hidden-focusable">
+        skip to main content</a>
+
+        <nav class="navbar navbar-expand-lg bg-dark sticky-top" data-bs-theme="dark" aria-label="Main">
+  <div class="container">
+    <a class="navbar-brand" href="#">Student Portfolio</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#mainNav" aria-controls="mainNav"
+            aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#formDemo">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="#floating">Floating labels</a></li>
+      </ul>
+      <span class="navbar-text">Bootstrap 5.3.8</span>
+    </div>
+  </div>
+</nav>
 
 </body>
 <script>
     function showState(state) {
         document.getElementById("loadingState")
-        .classList.add("d-none");
+            .classList.add("d-none");
         document.getElementById("successState")
-        .classList.add("d-none");
-         document.getElementById("emptyState")
-        .classList.add("d-none");
-         document.getElementById("errorState")
-        .classList.add("d-none");
+            .classList.add("d-none");
+        document.getElementById("emptyState")
+            .classList.add("d-none");
+        document.getElementById("errorState")
+            .classList.add("d-none");
         document.getElementById(state + "state")
-        .classList.remove("d-none");
+            .classList.remove("d-none");
 
     }
     function loadProjects() {
         showState("loading");
         // Simulating a server response
-        setTimeout(function() {
+        setTimeout(function () {
             showState("success");
         }, 2000);
     }
-    
 </script>
 
+
+ 
 </html>
