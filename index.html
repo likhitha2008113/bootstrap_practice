@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="app.js" defer></script>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" defer></script>
+</head>
+
+
+<body>
+  
+
+    <div class="container">
+        <div class="row gx-7 gy-6">
+            <div class="col-md-3">
+                <h1 class="heading">Bootstrap Practice</h1>
+                <p>Today is going to be day one of using and learning bootstrap framework</p>
+                <p>cdn - content delivery network</p>
+                <p> gutter is lie gap in css = g-5 is for both , gx-5 is only for x axis, gy-5 is for y axis</p>
+                <a href="#">Click Here</a>
+            </div>
+            <div class="col-4">
+                <h2>container 2</h2>
+                <p>col means column. </p>
+
+
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iure, perspiciatis. Aut sequi doloribus id
+                    provident ex vero culpa labore, ipsam nulla expedita neque molestias perferendis ratione, eveniet
+                    vel distinctio asperiores?</p>
+                <a href="#">Click Here</a>
+            </div>
+            <div class="col-md-3">
+                <h2 class="heading">container 3</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti recusandae animi dolor eveniet
+                    repudiandae, magnam repellendus?</p>
+                <a href="#">Click Here</a>
+            </div>
+            <div class="col-2">
+                <h2>container 4</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure pariatur, ducimus recusandae velit
+                    quasi esse et unde, nisi optio vel porro eum veniam!</p>
+                <a href="#">Click Here</a>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-6">
+                <h2 class="heading">Lorem, ipsum dolor.</h2>
+                <p>Each breakpoint was chosen to comfortably hold containers whose widths are multiples of 12.
+                    Breakpoints are also representative of a subset of common device sizes and viewport dimensions—they
+                    don’t specifically target every use case or device. Instead, the ranges provide a strong and
+                    consistent foundation to build on for nearly any device.</p>
+                <p>cdn - content delivery network</p>
+                <a href="#">Click Here</a>
+            </div>
+            <div class="col-6">
+                <h2>container 2</h2>
+                <p>col means column. </p>
+
+
+                <p>Lion ipsum dolor sit amet consectetur adipisicing elit. Odio assumenda minima facilis saepe
+                    perspiciatis adipisci id enim, harum provident sit reiciendis, neque similique quas aliquam error
+                    recusandae libero facere. Ad reprehenderit magnam incidunt possimus magni qui quibusdam, veritatis
+                    vero optio perferendis. Cumque quasi officiis libero iste qui enim animi eveniet.</p>
+                <p>cdn - content delivery network</p>
+                <a href="#">Click Here</a>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <hr>
+    <!-- order -->
+    <div class="container">
+        <h2>Oder Demo</h2>
+        <div class="row">
+            <div class="col-4 order-3">
+                <div class="demo" style="background-color: lightblue; padding: 20px; margin: 10px;">Box 1</div>
+            </div>
+            <div class="col-4 order-1">
+                <div class="demo" style="background-color: lightpink; padding: 20px; margin: 10px;">Box 2</div>
+            </div>
+            <div class="col-4 order-2">
+                <div class="demo" style="background-color: lightgoldenrodyellow; padding: 20px; margin: 10px;">Box 3
+                </div>
+            </div>
+            <div class="col-4 order-4">
+                <div class="demo" style="background-color: lightgreen; padding: 20px; margin: 10px;">Box 4</div>
+            </div>
+            <div class="col-4 order-5">
+                <div class="demo" style="background-color: lightcoral; padding: 20px; margin: 10px;">Box 5</div>
+            </div>
+            <div class="col-4 order-6">
+                <div class="demo" style="background-color: lightseagreen; padding: 20px; margin: 10px;">Box 6</div>
+            </div>
+
+        </div>
+
+        <hr>
+        <!-- offset -->
+        <div class="container">
+            <div class="row">
+                <div class="col-4 offset-5 demo bg-primary ">Box 1</div>
+            </div>
+            <div class="row">
+                <div class="col-4 offset-4 demo bg-secondary">Box 2</div>
+            </div>
+            <div class="row">
+                <div class="col-4 offset-3 demo bg-success">Box 3</div>
+            </div>
+            <div class="row">
+                <div class="col-4 offset-2 demo bg-info">Box 4</div>
+            </div>
+            <div class="row">
+                <div class="col-4 offset-1 demo bg-warning">Box 5</div>
+            </div>
+        </div>
+        <hr>
+
+        <!-- background -->
+        <h2 class="mb-4">Background Examples</h2>
+        <div class=" bg-primary text-white m-3 p-3">primary Background</div>
+        <div class=" bg-success text-white m-3 p-3">secondary Background</div>
+        <div class=" bg-danger text-white m-3 p-3">danger Background</div>
+
+
+        <hr>
+        <hr>
+
+
+
+        <!-- background -->
+        <h2 class="mb-4">Background Examples</h2>
+        <div class="bg-light text-dark m-5 p-3 border border-dark">light Background</div>
+
+        <div class="bg-warning text-dark m-5 p-3 border border-dark">warning Background</div>
+
+        <div class="bg-info text-dark m-5 p-3 border border-dark">info Background</div>
+
+
+        <hr>
+        <hr>
+
+
+
+        <!-- border -->
+        <h2 class="mb-4">Border Examples</h2>
+        <div class="p-3 m-5 mb-3 bg-light border border-3 border-success rounded-pill">successfully completed</div>
+
+        <div class="p-2  m-5 mb-2 bg-light border border-3 border-success rounded-pill">successfully completed</div>
+
+        <div class="p-1 m-5 mb-1 bg-light border border-3 border-success rounded-pill">successfully completed</div>
+
+
+        <hr>
+        <hr>
+
+
+
+
+        <!-- rounded -->
+        <h2 class="mb-4">Rounded Examples</h2>
+        <img src="https://placehold.co/150" class="rounded-circle" width="150" height="150" alt="">
+        <div class="p-3 mb-3 bg-light  border border-3 border-success rounded-4">successfully completed</div>
+
+
+        <hr>
+        <hr>
+
+
+
+
+        <!-- shadow -->
+        <h2 class="mb-4">Shadow Examples</h2>
+        <div class="shadow p-3 m-3 border border-primary rounded-5">
+            <h3>Student Information</h3>
+            <p>Name: SIRI</p>
+            <p>Course: HTML & CSS</p>
+        </div>
+
+        <div class="shadow-lg p-3 m-3 md-3 border border-primary rounded-5">
+            <h3>Student Information</h3>
+            <p>Name: SIRI</p>
+            <p>Course: HTML & CSS</p>
+        </div>
+        <hr>
+        <hr>
+
+
+        <!-- width -->
+        <h2 class="mb-4">Width Examples</h2>
+        <div class="bg-primary text-white p-3  mb-3 w-25"> width 25%</div>
+        <div class="bg-success text-white p-3  mb-3 w-50"> width 50%</div>
+        <div class="bg-danger text-white p-3   mb-3 w-75"> width 75%</div>
+        <div class="bg-warning text-dark p-3  mb-2  w-100"> width 100%</div>
+        <hr>
+        <hr>
+
+        <!-- font size -->
+        <h2 class="mb-4">Font Size Examples</h2>
+        <p class="fs-1">Font Size 1</p>
+
+        <p class="fs-2">Font Size 2</p>
+
+        <p class="fs-3">Font Size 3</p>
+
+        <p class="fs-4">Font Size 4</p>
+
+        <p class="fs-5">Font Size 5</p>
+
+        <p class="fs-6">Font Size 6</p>
+
+        <hr>
+        </hr>
+        <hr>
+        </hr>
+
+        <!-- fontweight--->
+        <h2 class="mb-4">Font Weight Examples</h2>
+        <p class="fw-bold fs-5">Bold Text</p>
+
+        <p class="fw-normal fs-5">Normal Text</p>
+
+        <p class="fw-light fs-5">Light Text</p>
+
+        <hr>
+        </hr>
+        <hr>
+        </hr>
+        <!-- text alignment -->
+        <h2 class="mb-4">Text Alignment Examples</h2>
+        <p class="text-start">Left Aligned Text</p>
+
+        <p class="text-center">Center Aligned Text</p>
+
+        <p class="text-end">Right Aligned Text</p>
+
+        <hr>
+        <hr>
+
+        <!-- text decoration -->
+        <h2 class="mb-4">Text Decoration Examples</h2>
+        <p class="text-decoration-underline">Underlined Text</p>
+
+        <p class="text-decoration-line-through">Line Through Text</p>
+
+        <p class="text-decoration-none">No Decoration Text</p>
+
+        <hr>
+        <hr>
+
+        <!-- text transform -->
+        <h2 class="mb-4">Text Transform Examples</h2>
+        <p class="text-lowercase text-info">lowercase text</p>
+
+        <p class="text-uppercase text-warning">uppercase text</p>
+
+        <p class="text-capitalize text-success">capitalize text</p>
+        <hr>
+        <hr>
+
+
+        <!-- display d-block -->
+        <h2 class="mb-4">Block Examples</h2>
+        <div class="bg-primary text-white p-3 mb-3 d-sm-block d-md-none d-lg-block">box 1</div>
+        <div class="bg-success text-white p-3 mb-3 d-sm-none d-md-block d-lg-block">box 2</div>
+        <div class="bg-danger text-white p-3 mb-3 d-sm-block d-md-none d-lg-block">box 3</div>
+        <hr>
+        <hr>
+
+        <!-- display d-inline in span -->
+        <h2 class="mb-4">Inline Examples</h2>
+        <span class="d-inline bg-danger ">This text is visible on medium screens only.</span>
+        <span class="d-none d-md-inline bg-success">This text is visible on medium screens only.</span>
+        <span class="d-none d-lg-inline bg-primary">This text is visible on large screens only.</span>
+
+        <hr>
+        <hr>
+
+        <!-- display d-inline in div -->
+        <h2 class="mb-4">Inline Examples</h2>
+        <div class="bg-primary text-white p-2 d-inline">This is an inline div</div>
+        <div class="bg-success text-white p-2 d-inline">This is another inline div</div>
+        <hr>
+        <hr>
+
+        <!-- display d-inline-block -->
+        <h2 class="mb-4">Inline Block Examples</h2>
+        <span class="d-inline-block bg-danger text-white p-2  w-100">This is an inline span</span>
+        <span class="d-inline-block bg-warning text-dark p-2 w-100">This is another inline span</span>
+        <span class="d-inline-block bg-info text-dark p-2  w-100">This is another inline span</span>
+        <hr>
+        <hr>
+
+
+
+        <!--position utilities-->
+        <h3 class="mb-3">position utilities</h3>
+        <div class="position-relative bg-light border p-5 mb-4">parent Box
+            <span class="position-absolute top-0 start-0 bg-primary text-white p-2">New Box</span>
+        </div>
+        <hr>
+        <hr>
+
+
+
+        <!-- Opacity Utilities -->
+        <h3 class="mb-3"> Opacity Utilities</h3>
+        <div class="bg-primary text-white p-3 mb-3 opacity-25">Opacity 25%</div>
+        <div class="bg-primary text-white p-3 mb-3 opacity-50">Opacity 50%</div>
+        <div class="bg-primary text-white p-3 mb-3 opacity-75">Opacity 75%</div>
+        <div class="bg-primary text-white p-3 mb-3 opacity-100">Opacity 100%</div>
+        <hr>
+        <hr>
+
+
+        <!-- Responsive Utilities
+        <h3 class="mb-3">Responsive Utilities</h3>
+        <div class="bg-primary text-white p-3 mb-3 d-sm-block d-md-none d-lg-block">Visible on small screens only</div>
+        <div class="bg-success text-white p-3 mb-3 d-sm-none d-md-block d-lg-none">Visible on medium screens only</div>
+        <div class="bg-danger text-white p-3 mb-3 d-sm-none d-md-none d-lg-block">Visible on large screens only</div> -->
+
+
+        <h3 class="mb-3"> Visibility Utilities </h3>
+        <div class="bg-success text-white p-3 mb-3 visible">i am visible</div>
+        <div class="bg-danger text-white p-3 mb-3 invisible">i am invisible</div>
+        <hr>
+        <hr>
+
+    </div>
+    <section>
+        <div class="container">
+            <h2 class="mb-4">Flexbox Examples</h2>
+            <div class="d-flex bg-primary text-white p-2 mb-2">
+                <div class="p-1">Flex Item 1</div>
+                <div class="p-1">Flex Item 2</div>
+                <div class="p-1">Flex Item 3</div>
+            </div>
+
+
+
+            <div class="d-flex flex-column justify-content-center vh-100  bg-success text-white p-2 mb-2">
+                <div class="p-1">Flex Item 1</div>
+                <div class="p-1">Flex Item 2</div>
+                <div class="p-1">Flex Item 3</div>
+            </div>
+
+
+
+
+            <div class="d-flex flex-row-reverse bg-danger text-white p-2 mb-2">
+                <div class="p-1">Flex Item 1</div>
+                <div class="p-1">Flex Item 2</div>
+                <div class="p-1">Flex Item 3</div>
+            </div>
+
+
+
+
+            <div class="d-flex  justify-content-start bg-warning text-dark p-2 mb-2">
+                <div class="p-1">Flex Item 1</div>
+                <div class="p-1">Flex Item 2</div>
+                <div class="p-1">Flex Item 3</div>
+            </div>
+
+
+
+
+            <div class="d-flex align-items-center bg-info text-white p-2 mb-2" style="height: 150px;">
+                <div class="p-1">Flex Item 1</div>
+                <div class="p-1">Flex Item 2</div>
+                <div class="p-1">Flex Item 3</div>
+            </div>
+        </div>
+
+
+
+    </section>
+    <hr>
+    <hr>
+
+
+    <!-- table -->
+
+    <div class="container mt-4">
+        <h2 class="mb-4">Student Details</h2>
+
+        <table class="table table-striped table-hover table-border">
+            <thead>
+                <tr>
+                    <th class="bg-primary text-white">s.no</th>
+                    <th class="bg-primary text-white">name</th>
+                    <th class="bg-primary text-white">Branch</th>
+                    <th class="bg-primary text-white">Roll Number</th>
+                    <th class="bg-primary text-white">Marks</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="bg-success-subtle">1</td>
+                    <td class="bg-success-subtle">John Doe</td>
+                    <td class="bg-success-subtle">Computer Science</td>
+                    <td class="bg-success-subtle">12345</td>
+                    <td class="bg-success-subtle">85</td>
+                </tr>
+                <tr>
+                    <td class="bg-secondary-subtle">2</td>
+                    <td class="bg-secondary-subtle">Jane Smith</td>
+                    <td class="bg-secondary-subtle">Mathematics</td>
+                    <td class="bg-secondary-subtle">67890</td>
+                    <td class="bg-secondary-subtle">92</td>
+                </tr>
+                <tr>
+                    <td class="bg-warning-subtle">3</td>
+                    <td class="bg-warning-subtle">Michael Johnson</td>
+                    <td class="bg-warning-subtle">Physics</td>
+                    <td class="bg-warning-subtle">54321</td>
+                    <td class="bg-warning-subtle">78</td>
+                </tr>
+                <tr>
+                    <td class="bg-danger-subtle">4</td>
+                    <td class="bg-danger-subtle">Emily Davis</td>
+                    <td class="bg-danger-subtle">Chemistry</td>
+                    <td class="bg-danger-subtle">98765</td>
+                    <td class="bg-danger-subtle">88</td>
+                </tr>
+                <tr>
+                    <td class="bg-success-subtle">5</td>
+                    <td class="bg-success-subtle">William Brown</td>
+                    <td class="bg-success-subtle">Biology</td>
+                    <td class="bg-success-subtle">24680</td>
+                    <td class="bg-success-subtle">95</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <hr>
+    <hr>
+
+
+    <!-- image -->
+    <div class="container">
+        <h2 class="mb-4">Nature Images</h2>
+        <img src="https://rukminim3.flixcart.com/image/480/480/kxm5qq80/wallpaper/f/c/g/61-61-1-yy38-color-solution-original-imagaf3kxjwppcnv.jpeg?q=90"
+            alt="Sample Image" class="img-fluid">
+    </div>
+
+    <hr>
+    <hr>
+
+    <!-- buttons -->
+    <div class="container">
+        <h2 class="mb-4">Buttons</h2>
+        <button class="btn btn-secondary">secondary</button>
+
+        <button class="btn btn-success">success</button>
+
+        <button class="btn btn-danger">danger</button>
+
+        <button class="btn btn-dark">Dark</button>
+
+        <button class="btn btn-light">light</button>
+
+        <button class="btn btn-warning">warning</button>
+
+        <button class="btn btn-info">info</button>
+        <hr>
+        <hr>
+
+
+        <!-- outline buttons -->
+        <button class="btn btn-outline-primary">primary</button>
+
+        <button class="btn btn-outline-success">success</button>
+
+        <button class="btn btn-outline-danger btn-sm">Delete</button>
+
+        <button class="btn btn-outline-dark">Dark</button>
+
+
+
+        <hr>
+        <hr>
+
+
+        <!-- button group -->
+        <div class="btn-group mt-5">
+
+            <button class="btn btn-outline-primary">Left</button>
+
+            <button class="btn btn-outline-primary">Middle</button>
+
+            <button class="btn btn-outline-primary">Right</button>
+        </div>
+
+        <hr>
+        <hr>
+
+        <!-- <div class="container mt-4">
+
+    <h2>Badges And Alerts </h2>
+    <h3>Notifications <span class="badge bg-primary">5</span></h3>
+    <h3>Messages <span class="badge bg-success">10</span></h3> -->
+
+        <section class="mb-5">
+            <h2 class="h5 text-uppercase text-secondary">Badges and Alerts</h2>
+            <p>Project categories
+                <span class="badge text-bg-primary">Web </span>
+                <span class="badge text-bg-secondary rounded-pill">Design</span>
+                <span class="badge text-bg-success">completed</span>
+            </p>
+        </section>
+        <div class="alert alert-success" role="alert">
+            <strong>Success!</strong> your work has been saved.
+            <a href="#" class="alert-link">View the cards</a>
+        </div>
+        <div class="alert alert-warning" role="alert">
+            <h3 class="alert-heading h5">Head up</h3>
+            <p class="mb-0">some project link are still examples.</p>
+
+        </div>
+        <hr>
+        <hr>
+
+
+        <div class="container-fluid">
+            <h1 class="text-center text-primary fw-bold mb-2" id="content">content component</h1>
+            <h3 class="mb-3">1.Typography Text</h3>
+            <p>This is a simple paragraph to demonstrate typography in Bootstrap.</p>
+            <h1>1.Bootstrap heading</h1>
+            <h2>2.Bootstrap heading</h2>
+            <h3>3.Bootstrap heading</h3>
+            <h4>4.Bootstrap heading</h4>
+            <h5>5.Bootstrap heading</h5>
+            <h6>6.Bootstrap heading</h6>
+            <p class="lead">This is a lead paragraph. It stands out from regular paragraphs.</p>
+            <h3>Fancy display heading <small class="text-muted">with faded secondary text</small></h3>
+            <p>You can use the mark tag to <mark>highlight</mark> text.</p>
+            <p><del>This line of text is meant to be treated as deleted text.</del></p>
+            <p><s>This line of text is meant to be treated as no longer accurate.</s></p>
+            <p><ins>This line of text is meant to be treated as an addition to the document.</ins></p>
+            <p><u>This line of text will render as underlined.</u></p>
+            <p><small>This line of text is meant to be treated as fine print.</small></p>
+            <p><strong>This is a bold paragraph.</strong></p>
+            <p><em>This is an italic paragraph.</em></p>
+        </div>
+
+        <!--LIST GROUP AND BREADCRUMB-->
+        <section class="mb-5">
+            <h2 class="h6 text-uppercase text-secondary">List group and breadcrumb</h2>
+            <ul class="list-group mb-4">
+                <li class="list-group-items active" aria-current="true">Current course</li>
+                <li class="list-group-items">Html and css</li>
+                <li class="list-group-items d-flex justify-content-between align-items-center">
+                    Bootstrap
+                    <span class="badge bg-primary rounded-pill">3</span>
+                </li>
+            </ul>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="#">Home</a></li>
+                    <li class="breadcrumb-item"><a href="#cards">Projects</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Bootstrap</li>
+                </ol>
+            </nav>
+        </section>
+
+        <main class="container py-4"></main>
+        <section id="cards" class="mb-5">
+            <h2 class="h6 text-uppercase text-secondary">Cards and responsive</h2>
+            <p>one column on phones, two from md, three from lg. Resize the browser to see it.</p>
+            <div id="projectGrid" class="row row-cols-1 row-cols-2 row-cols-lg-3 g-4">
+                <div class="col">
+                    <article class="card h-100 card--featured">
+                        <img src="https://placehold.co/800x450/0d6efd/ffffff?text=projects" class="card-img-top"
+                            alt="Placeholder Image">
+                        <div class="card-body">
+                            <span class="badge bg-primary mb-2">web</span>
+                            <h3 class="card-title">project</h3>
+                            <p class="card-text">This is a longer card with supporting text below as a natural lead-in
+                                to additional content. This content is a little bit longer.</p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="btn btn-sm btn-outline-primary">view projects</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="card h-100 card--featured">
+                        <img src="https://placehold.co/800x450/0d6efd/ffffff?text=skills" class="card-img-top"
+                            alt="Placeholder Image">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">web design</span>
+                            <h3 class="card-title">skills</h3>
+                            <p class="card-text">This is a longer card with supporting text below as a natural lead-in
+                                to additional content. This content is a little bit longer.</p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="btn btn-sm btn-outline-primary">view skills</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        </main>
+        
+                    </body>
+
+
+</html>
